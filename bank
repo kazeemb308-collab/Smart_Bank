@@ -1,0 +1,8 @@
+cd "C:\Users\Bami\Desktop\Smart Bank"
+git init
+git add .
+git commit -m "Initial commit - smart bank"
+# create a GitHub repo (via web) then:
+git remote add origin https://github.com/<your-user>/<your-repo>.git
+git branch -M main
+git push -u origin main
